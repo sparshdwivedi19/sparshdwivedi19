@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sparshdwivedi19/sparshdwivedi19/main/banner.png" />
+</p>
+
+
 # Hi 👋, I'm Sparsh Dwivedi
 
 <h3 align="left">🚀 Full Stack Developer | AI Enthusiast | DSA Practitioner</h3>
